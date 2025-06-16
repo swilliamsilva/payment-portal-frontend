@@ -1,0 +1,12 @@
+:root {
+  --primary-color: #005fcc; /* Um azul primário */
+  --secondary-color: #00aaff; /* Um azul secundário mais claro */
+  --accent-color: #003f8a; /* Um azul mais escuro para acentos */
+  --background-color: #f0f8ff; /* Um azul muito claro para fundo */
+  --text-color: #333333;
+  --white-color: #ffffff;
+  --border-color: #cce0ff;
+  --error-color: #d32f2f;
+  --success-color: #388e3c;
+}
+
